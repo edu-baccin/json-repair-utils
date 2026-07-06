@@ -1,0 +1,39 @@
+{
+  "courseName": "Example Course",
+  "lessonPieces": [
+    {
+      "lesson_id": "EX_L1",
+      "text": "Sample narration text for lesson one.",
+      "alignments": {
+        "alignments": [
+          {
+            "id": 0,
+            "start": 0.0,
+            "end": 1.2,
+            "text": "Sample sentence one."
+          },
+          {
+            "id": 1,
+            "start": 1.2,
+            "end": 2.4,
+            "text": "Sample sentence two."
+          }
+        ]
+      }
+    },
+    {
+      "lesson_id": "EX_L2",
+      "text": "Sample narration text for lesson two.",
+      "alignments": {
+        "alignments": [
+          {
+            "id": 0,
+            "start": 0.0,
+            "end": 1.5,
+            "text": "Sample sentence three."
+          }
+        ]
+      }
+    }
+  ]
+}

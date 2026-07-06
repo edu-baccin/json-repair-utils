@@ -1,0 +1,19 @@
+{
+  "courseName": "Example Course",
+  "lessons": [
+    {
+      "lesson_id": "EX_P1_L1",
+      "title": "Sample Lesson One"
+    },
+    {
+      "lesson_id": "EX_P2_L5",
+      "title": "Sample Lesson Two",
+      "prerequisites": ["EX_P1_L1"]
+    },
+    {
+      "lesson_id": "EX_P3_L1",
+      "title": "Sample Lesson Three",
+      "prerequisites": ["EX_P2_L5"]
+    }
+  ]
+}

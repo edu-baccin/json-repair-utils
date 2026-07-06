@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+cred.json
+*.pem
+*.p8
+.DS_Store
+*.xlsx
+
+# generated output from running the example scripts
+*_output.json
+examples/**/output.json

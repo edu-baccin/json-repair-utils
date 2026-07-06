@@ -1,0 +1,13 @@
+{
+  "courseName": "Example Course",
+  "lessonPieces": [
+    {
+      "lesson_id": "EX_L1",
+      "videoClipUrl": "https://example-bucket.s3.amazonaws.com/generated_videos/Example Course Name/clip1.mp4"
+    },
+    {
+      "lesson_id": "EX_L2",
+      "videoClipUrl": "https://example-bucket.s3.amazonaws.com/generated_videos/clip2.mp4"
+    }
+  ]
+}

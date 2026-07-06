@@ -1,0 +1,2 @@
+# All scripts in this repo use only the Python standard library
+# (json, csv, argparse) -- no third-party runtime dependencies.

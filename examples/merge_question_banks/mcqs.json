@@ -1,0 +1,43 @@
+{
+  "MCQ": [
+    {
+      "subject": "Example Science",
+      "lessons": [
+        {
+          "lesson": "Example Lesson One",
+          "lesson_id": "EX_L1",
+          "assessments": [
+            {
+              "question": "Sample Question 1?",
+              "options": [
+                "A. Sample Option A",
+                "B. Sample Option B",
+                "C. Sample Option C",
+                "D. Sample Option D"
+              ],
+              "answer": "B",
+              "explanation": "Sample explanation for why B is correct."
+            }
+          ]
+        },
+        {
+          "lesson": "Example Lesson Two",
+          "lesson_id": "EX_L2",
+          "assessments": [
+            {
+              "question": "Sample Question 2?",
+              "options": [
+                "A. Sample Option A",
+                "B. Sample Option B",
+                "C. Sample Option C",
+                "D. Sample Option D"
+              ],
+              "answer": "A",
+              "explanation": "Sample explanation for why A is correct."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

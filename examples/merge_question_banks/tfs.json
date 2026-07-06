@@ -1,0 +1,31 @@
+{
+  "TF": [
+    {
+      "subject": "Example Science",
+      "lessons": [
+        {
+          "lesson": "Example Lesson One",
+          "lesson_id": "EX_L1",
+          "completions": [
+            {
+              "statement": "Sample statement 1 is true.",
+              "answer": "True",
+              "explanation": "Sample explanation for why this statement is true."
+            }
+          ]
+        },
+        {
+          "lesson": "Example Lesson Three",
+          "lesson_id": "EX_L3",
+          "completions": [
+            {
+              "statement": "Sample statement 2 is false.",
+              "answer": "False",
+              "explanation": "Sample explanation for why this statement is false."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
